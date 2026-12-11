@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Astro | Creative Portfolio</title>
+  <meta name="description" content="A creative developer portfolio exploring the digital universe.">
+</head>
+
+<body>
+  <canvas id="bg-canvas"></canvas>
+
+  <nav>
+    <div class="logo">ASTRO</div>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home">
+      <div class="hero-content">
+        <p class="eyebrow">Ready for Liftoff?</p>
+        <h1>CRAFTING <br><span class="gradient-text">DIGITAL MAGIC</span></h1>
+        <p class="subtitle">I build immersive, bouncy, and beautiful web experiences.</p>
+        <a href="#work" class="cta-btn">View Projects</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2>The Creative Lab</h2>
+        <p>I am a creative developer who loves to mix code with color. My mission is to turn boring websites into
+          vibrant, interactive playgrounds.</p>
+        <div class="stats">
+          <div class="stat-item">
+            <span class="number">5+</span>
+            <span class="label">Years of Fun</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">50+</span>
+            <span class="label">Projects Shipped</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">100%</span>
+            <span class="label">Happy Clients</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work">
+      <div class="container">
+        <h2>Selected Works</h2>
+        <div class="projects-grid">
+          <div class="project-card">
+            <div class="card-content">
+              <h3>Nebula Dashboard</h3>
+              <p>A real-time analytics platform that pops with data.</p>
+              <span class="tag">React</span> <span class="tag">D3.js</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="card-content">
+              <h3>Starlight Commerce</h3>
+              <p>E-commerce solution designed to convert.</p>
+              <span class="tag">Next.js</span> <span class="tag">Shopify</span>
+            </div>
+          </div>
+          <div class="project-card">
+            <div class="card-content">
+              <h3>Void Chat</h3>
+              <p>Secure messaging with a playful twist.</p>
+              <span class="tag">Socket.io</span> <span class="tag">Node.js</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Let's Chat</h2>
+        <p>Got a crazy idea? Let's make it happen.</p>
+        <form id="contact-form" onsubmit="event.preventDefault();">
+          <input type="text" placeholder="Your Name" required>
+          <input type="email" placeholder="Your Email" required>
+          <textarea placeholder="Tell me about your project..." rows="5" required></textarea>
+          <button type="submit" class="cta-btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Astro Portfolio. Made with ✨ and ☕.</p>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
